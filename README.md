@@ -2,6 +2,8 @@
 
 # 📚 Python Library
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Topics](https://img.shields.io/badge/topics-fundamentals%20%C2%B7%20OOP%20%C2%B7%20Flask%20%C2%B7%20FastAPI%20%C2%B7%20asyncio-green) ![Updated daily](https://img.shields.io/badge/updated-daily-orange)
+
 **Wilmer Prada** · Python Developer · Backend & Full Stack · Madrid
 
 A reference library with the code and concepts used in Python, explained with runnable, commented examples: from variables to Flask, FastAPI, databases and asyncio.
@@ -58,6 +60,7 @@ Inside each file you will find an explanation of the topic, the syntax, practica
 - [archivos.py](06-archivos-y-errores/archivos.py) — Reading and writing text files
 - [excepciones.py](06-archivos-y-errores/excepciones.py) — try / except / finally and custom errors
 - [json_datos.py](06-archivos-y-errores/json_datos.py) — JSON: saving and loading data
+- [csv_files.py](06-archivos-y-errores/csv_files.py) — CSV files with the csv module: DictReader, DictWriter and European `;` format
 
 ### Essential standard modules — `07-modulos-estandar/`
 
