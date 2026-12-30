@@ -2,7 +2,7 @@
 
 # 📚 Python Library
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Topics](https://img.shields.io/badge/topics-fundamentals%20%C2%B7%20OOP%20%C2%B7%20Flask%20%C2%B7%20FastAPI%20%C2%B7%20asyncio-green) ![Updated daily](https://img.shields.io/badge/updated-daily-orange)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Topics](https://img.shields.io/badge/topics-fundamentals%20%C2%B7%20OOP%20%C2%B7%20Flask%20%C2%B7%20FastAPI%20%C2%B7%20asyncio%20%C2%B7%20pytest-green) ![Updated daily](https://img.shields.io/badge/updated-daily-orange)
 
 **Wilmer Prada** · Python Developer · Backend & Full Stack · Madrid
 
@@ -16,6 +16,7 @@ Each file is standalone and can be run directly:
 python 01-fundamentos/variables_y_tipos.py
 python 07-modulos-estandar/itertools_tools.py
 python 08-bases-de-datos/sqlite3_crud.py
+python 11-testing/pytest_testing.py
 ```
 
 Inside each file you will find an explanation of the topic, the syntax, practical examples with their expected output in comments, and the most common mistakes. The web examples (Flask and FastAPI) explain how to install the dependencies with `pip`.
@@ -87,10 +88,15 @@ Inside each file you will find an explanation of the topic, the syntax, practica
 - [clases_de_datos.py](10-avanzado/clases_de_datos.py) — Data classes with @dataclass
 - [typing_tipos.py](10-avanzado/typing_tipos.py) — Type annotations
 
+### Testing — `11-testing/`
+
+- [pytest_testing.py](11-testing/pytest_testing.py) — Testing with pytest: assert, pytest.raises, parametrize, fixtures and float comparisons (also runs without pytest installed)
+
 ## Requirements
 
 - Python 3.10 or higher for the complete library.
 - Flask and FastAPI only for the web section: `pip install flask fastapi uvicorn`.
+- pytest only for the testing section: `pip install pytest`.
 
 ---
 
